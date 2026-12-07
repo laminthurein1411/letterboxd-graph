@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-06T06:20:18.133Z",
+  "generatedAt": "2026-12-07T06:49:22.702Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18866,7 +18866,7 @@
   },
   "allTime": {
     "scope": "all",
-    "films": 2295,
+    "films": 2296,
     "entries": 544,
     "distinctFilms": 540,
     "firstEntry": "2022-10-01",
