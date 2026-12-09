@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-08T10:10:24.501Z",
+  "generatedAt": "2026-12-09T10:10:06.851Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 7
   },
   "stats": {
-    "films": 232,
-    "daysActive": 159,
+    "films": 233,
+    "daysActive": 160,
     "streak": 5,
     "streakFilms": 14,
     "rewatches": 6,
@@ -11102,10 +11102,24 @@
       "date": "2026-12-08",
       "week": 101,
       "weekday": 2,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 3.5,
+      "films": [
+        {
+          "title": "No Rest for the Wicked",
+          "year": "2026",
+          "rating": 3.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/laminthurein/film/no-rest-for-the-wicked-2026/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/laminthurein/film/no-rest-for-the-wicked-2026/",
+          "filmUid": "film:1363067",
+          "lid": "VbXw",
+          "slug": "no-rest-for-the-wicked-2026"
+        }
+      ],
+      "level": 1,
       "inRange": true,
       "url": "https://letterboxd.com/laminthurein/diary/films/for/2026/12/08/"
     },
@@ -15651,9 +15665,44 @@
         }
       ],
       "url": "https://letterboxd.com/laminthurein/diary/films/for/2026/11/26/"
+    },
+    {
+      "date": "2026-12-08",
+      "count": 1,
+      "ratingAvg": 3.5,
+      "films": [
+        {
+          "title": "No Rest for the Wicked",
+          "year": "2026",
+          "rating": 3.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/laminthurein/film/no-rest-for-the-wicked-2026/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/laminthurein/film/no-rest-for-the-wicked-2026/",
+          "filmUid": "film:1363067",
+          "lid": "VbXw",
+          "slug": "no-rest-for-the-wicked-2026"
+        }
+      ],
+      "url": "https://letterboxd.com/laminthurein/diary/films/for/2026/12/08/"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-08",
+      "title": "No Rest for the Wicked",
+      "year": "2026",
+      "rating": 3.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/laminthurein/film/no-rest-for-the-wicked-2026/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/laminthurein/film/no-rest-for-the-wicked-2026/",
+      "filmUid": "film:1363067",
+      "lid": "VbXw",
+      "slug": "no-rest-for-the-wicked-2026"
+    },
     {
       "date": "2026-11-26",
       "title": "You Can See Everything",
@@ -15863,20 +15912,6 @@
       "filmUid": "film:1196808",
       "lid": "Odry",
       "slug": "minions-monsters-2026"
-    },
-    {
-      "date": "2026-08-12",
-      "title": "Our Hero, Balthazar",
-      "year": "2025",
-      "rating": 3.5,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/laminthurein/film/our-hero-balthazar/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/laminthurein/film/our-hero-balthazar/",
-      "filmUid": "film:1342318",
-      "lid": "UjYU",
-      "slug": "our-hero-balthazar"
     }
   ],
   "byYear": {
@@ -18257,33 +18292,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 81,
-      "distinctFilms": 80,
+      "entries": 82,
+      "distinctFilms": 81,
       "firstEntry": "2026-01-01",
-      "lastEntry": "2026-11-26",
-      "spanDays": 330,
-      "daysActive": 62,
+      "lastEntry": "2026-12-08",
+      "spanDays": 342,
+      "daysActive": 63,
       "multiFilmDays": 17,
       "rewatches": 1,
       "liked": 7,
-      "rated": 81,
+      "rated": 82,
       "releaseBreakdown": {
-        "sameYear": 31,
+        "sameYear": 32,
         "older": 50,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 80,
+        "firstWatches": 81,
         "rewatches": 1
       },
       "reviewBreakdown": {
-        "reviewed": 79,
+        "reviewed": 80,
         "notReviewed": 2
       },
       "averageRating": 3.4,
-      "perDay": 0.25,
+      "perDay": 0.24,
       "perWeek": 1.7,
-      "perMonth": 7.5,
+      "perMonth": 7.3,
       "streak": {
         "length": 4,
         "startDate": "2026-01-16",
@@ -18302,14 +18337,14 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 81,
-          "days": 62
+          "films": 82,
+          "days": 63
         }
       ],
       "perWeekday": [
         12,
         15,
-        11,
+        12,
         15,
         10,
         13,
@@ -18327,7 +18362,7 @@
         2,
         4,
         8,
-        0
+        1
       ],
       "monthSeries": [
         {
@@ -18373,6 +18408,10 @@
         {
           "month": "2026-11",
           "count": 8
+        },
+        {
+          "month": "2026-12",
+          "count": 1
         }
       ],
       "weekSeries": [
@@ -18674,7 +18713,7 @@
           "week": 50,
           "start": "2026-12-07",
           "end": "2026-12-13",
-          "count": 0
+          "count": 1
         },
         {
           "week": 51,
@@ -18718,7 +18757,7 @@
         },
         {
           "rating": 3.5,
-          "count": 27
+          "count": 28
         },
         {
           "rating": 4,
@@ -18773,7 +18812,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 58,
+          "count": 59,
           "averageRating": 3.5
         }
       ],
@@ -18848,52 +18887,52 @@
           "slug": "resident-evil-2026"
         },
         {
-          "n": 81,
+          "n": 82,
           "kind": "latest",
-          "date": "2026-11-26",
-          "title": "You Can See Everything",
+          "date": "2026-12-08",
+          "title": "No Rest for the Wicked",
           "year": "2026",
-          "rating": 4.5,
-          "url": "https://letterboxd.com/laminthurein/film/you-can-see-everything/",
+          "rating": 3.5,
+          "url": "https://letterboxd.com/laminthurein/film/no-rest-for-the-wicked-2026/",
           "reviewed": true,
-          "reviewUrl": "https://letterboxd.com/laminthurein/film/you-can-see-everything/",
-          "filmUid": "film:1629443",
-          "lid": "16mVo",
-          "slug": "you-can-see-everything"
+          "reviewUrl": "https://letterboxd.com/laminthurein/film/no-rest-for-the-wicked-2026/",
+          "filmUid": "film:1363067",
+          "lid": "VbXw",
+          "slug": "no-rest-for-the-wicked-2026"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 2296,
-    "entries": 544,
-    "distinctFilms": 540,
+    "films": 2298,
+    "entries": 545,
+    "distinctFilms": 541,
     "firstEntry": "2022-10-01",
-    "lastEntry": "2026-11-26",
-    "spanDays": 1518,
-    "daysActive": 332,
+    "lastEntry": "2026-12-08",
+    "spanDays": 1530,
+    "daysActive": 333,
     "multiFilmDays": 115,
     "rewatches": 24,
     "liked": 113,
-    "rated": 544,
+    "rated": 545,
     "releaseBreakdown": {
-      "sameYear": 150,
+      "sameYear": 151,
       "older": 394,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 520,
+      "firstWatches": 521,
       "rewatches": 24
     },
     "reviewBreakdown": {
-      "reviewed": 528,
+      "reviewed": 529,
       "notReviewed": 16
     },
     "averageRating": 3.5,
     "perDay": 0.36,
     "perWeek": 2.5,
-    "perMonth": 10.9,
+    "perMonth": 10.8,
     "streak": {
       "length": 7,
       "startDate": "2022-10-08",
@@ -18932,14 +18971,14 @@
       },
       {
         "year": 2026,
-        "films": 81,
-        "days": 62
+        "films": 82,
+        "days": 63
       }
     ],
     "perWeekday": [
       69,
       98,
-      76,
+      77,
       74,
       70,
       77,
@@ -18957,7 +18996,7 @@
       25,
       63,
       64,
-      62
+      63
     ],
     "monthSeries": [
       {
@@ -19159,6 +19198,10 @@
       {
         "month": "2026-11",
         "count": 8
+      },
+      {
+        "month": "2026-12",
+        "count": 1
       }
     ],
     "weekSeries": [],
@@ -19189,7 +19232,7 @@
       },
       {
         "rating": 3.5,
-        "count": 137
+        "count": 138
       },
       {
         "rating": 4,
@@ -19256,7 +19299,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 285,
+        "count": 286,
         "averageRating": 3.5
       }
     ],
@@ -19389,18 +19432,18 @@
         "slug": "le-beau-mec"
       },
       {
-        "n": 544,
+        "n": 545,
         "kind": "latest",
-        "date": "2026-11-26",
-        "title": "You Can See Everything",
+        "date": "2026-12-08",
+        "title": "No Rest for the Wicked",
         "year": "2026",
-        "rating": 4.5,
-        "url": "https://letterboxd.com/laminthurein/film/you-can-see-everything/",
+        "rating": 3.5,
+        "url": "https://letterboxd.com/laminthurein/film/no-rest-for-the-wicked-2026/",
         "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/laminthurein/film/you-can-see-everything/",
-        "filmUid": "film:1629443",
-        "lid": "16mVo",
-        "slug": "you-can-see-everything"
+        "reviewUrl": "https://letterboxd.com/laminthurein/film/no-rest-for-the-wicked-2026/",
+        "filmUid": "film:1363067",
+        "lid": "VbXw",
+        "slug": "no-rest-for-the-wicked-2026"
       }
     ]
   }
