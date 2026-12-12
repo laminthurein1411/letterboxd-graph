@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-11T14:01:58.091Z",
+  "generatedAt": "2026-12-12T13:59:12.932Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 7
   },
   "stats": {
-    "films": 233,
-    "daysActive": 160,
+    "films": 234,
+    "daysActive": 161,
     "streak": 5,
     "streakFilms": 14,
     "rewatches": 6,
@@ -11160,10 +11160,24 @@
       "date": "2026-12-12",
       "week": 101,
       "weekday": 6,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 4,
+      "films": [
+        {
+          "title": "Racewalkers",
+          "year": "2025",
+          "rating": 4,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/laminthurein/film/racewalkers/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/laminthurein/film/racewalkers/",
+          "filmUid": "film:1055626",
+          "lid": "Iiag",
+          "slug": "racewalkers"
+        }
+      ],
+      "level": 1,
       "inRange": true,
       "url": "https://letterboxd.com/laminthurein/diary/films/for/2026/12/12/"
     },
@@ -15686,9 +15700,44 @@
         }
       ],
       "url": "https://letterboxd.com/laminthurein/diary/films/for/2026/12/08/"
+    },
+    {
+      "date": "2026-12-12",
+      "count": 1,
+      "ratingAvg": 4,
+      "films": [
+        {
+          "title": "Racewalkers",
+          "year": "2025",
+          "rating": 4,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/laminthurein/film/racewalkers/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/laminthurein/film/racewalkers/",
+          "filmUid": "film:1055626",
+          "lid": "Iiag",
+          "slug": "racewalkers"
+        }
+      ],
+      "url": "https://letterboxd.com/laminthurein/diary/films/for/2026/12/12/"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-12",
+      "title": "Racewalkers",
+      "year": "2025",
+      "rating": 4,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/laminthurein/film/racewalkers/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/laminthurein/film/racewalkers/",
+      "filmUid": "film:1055626",
+      "lid": "Iiag",
+      "slug": "racewalkers"
+    },
     {
       "date": "2026-12-08",
       "title": "No Rest for the Wicked",
@@ -15898,20 +15947,6 @@
       "filmUid": "film:1383867",
       "lid": "W44m",
       "slug": "on-the-sea-2025"
-    },
-    {
-      "date": "2026-08-13",
-      "title": "Minions & Monsters",
-      "year": "2026",
-      "rating": 4,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/laminthurein/film/minions-monsters-2026/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/laminthurein/film/minions-monsters-2026/",
-      "filmUid": "film:1196808",
-      "lid": "Odry",
-      "slug": "minions-monsters-2026"
     }
   ],
   "byYear": {
@@ -18292,27 +18327,27 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 82,
-      "distinctFilms": 81,
+      "entries": 83,
+      "distinctFilms": 82,
       "firstEntry": "2026-01-01",
-      "lastEntry": "2026-12-08",
-      "spanDays": 342,
-      "daysActive": 63,
+      "lastEntry": "2026-12-12",
+      "spanDays": 346,
+      "daysActive": 64,
       "multiFilmDays": 17,
       "rewatches": 1,
       "liked": 7,
-      "rated": 82,
+      "rated": 83,
       "releaseBreakdown": {
         "sameYear": 32,
-        "older": 50,
+        "older": 51,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 81,
+        "firstWatches": 82,
         "rewatches": 1
       },
       "reviewBreakdown": {
-        "reviewed": 80,
+        "reviewed": 81,
         "notReviewed": 2
       },
       "averageRating": 3.4,
@@ -18337,8 +18372,8 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 82,
-          "days": 63
+          "films": 83,
+          "days": 64
         }
       ],
       "perWeekday": [
@@ -18348,7 +18383,7 @@
         15,
         10,
         13,
-        5
+        6
       ],
       "perMonthOfYear": [
         15,
@@ -18362,7 +18397,7 @@
         2,
         4,
         8,
-        1
+        2
       ],
       "monthSeries": [
         {
@@ -18411,7 +18446,7 @@
         },
         {
           "month": "2026-12",
-          "count": 1
+          "count": 2
         }
       ],
       "weekSeries": [
@@ -18713,7 +18748,7 @@
           "week": 50,
           "start": "2026-12-07",
           "end": "2026-12-13",
-          "count": 1
+          "count": 2
         },
         {
           "week": 51,
@@ -18761,7 +18796,7 @@
         },
         {
           "rating": 4,
-          "count": 22
+          "count": 23
         },
         {
           "rating": 4.5,
@@ -18812,7 +18847,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 59,
+          "count": 60,
           "averageRating": 3.5
         }
       ],
@@ -18887,46 +18922,46 @@
           "slug": "resident-evil-2026"
         },
         {
-          "n": 82,
+          "n": 83,
           "kind": "latest",
-          "date": "2026-12-08",
-          "title": "No Rest for the Wicked",
-          "year": "2026",
-          "rating": 3.5,
-          "url": "https://letterboxd.com/laminthurein/film/no-rest-for-the-wicked-2026/",
+          "date": "2026-12-12",
+          "title": "Racewalkers",
+          "year": "2025",
+          "rating": 4,
+          "url": "https://letterboxd.com/laminthurein/film/racewalkers/",
           "reviewed": true,
-          "reviewUrl": "https://letterboxd.com/laminthurein/film/no-rest-for-the-wicked-2026/",
-          "filmUid": "film:1363067",
-          "lid": "VbXw",
-          "slug": "no-rest-for-the-wicked-2026"
+          "reviewUrl": "https://letterboxd.com/laminthurein/film/racewalkers/",
+          "filmUid": "film:1055626",
+          "lid": "Iiag",
+          "slug": "racewalkers"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 2298,
-    "entries": 545,
-    "distinctFilms": 541,
+    "films": 2299,
+    "entries": 546,
+    "distinctFilms": 542,
     "firstEntry": "2022-10-01",
-    "lastEntry": "2026-12-08",
-    "spanDays": 1530,
-    "daysActive": 333,
+    "lastEntry": "2026-12-12",
+    "spanDays": 1534,
+    "daysActive": 334,
     "multiFilmDays": 115,
     "rewatches": 24,
     "liked": 113,
-    "rated": 545,
+    "rated": 546,
     "releaseBreakdown": {
       "sameYear": 151,
-      "older": 394,
+      "older": 395,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 521,
+      "firstWatches": 522,
       "rewatches": 24
     },
     "reviewBreakdown": {
-      "reviewed": 529,
+      "reviewed": 530,
       "notReviewed": 16
     },
     "averageRating": 3.5,
@@ -18971,8 +19006,8 @@
       },
       {
         "year": 2026,
-        "films": 82,
-        "days": 63
+        "films": 83,
+        "days": 64
       }
     ],
     "perWeekday": [
@@ -18982,7 +19017,7 @@
       74,
       70,
       77,
-      80
+      81
     ],
     "perMonthOfYear": [
       42,
@@ -18996,7 +19031,7 @@
       25,
       63,
       64,
-      63
+      64
     ],
     "monthSeries": [
       {
@@ -19201,7 +19236,7 @@
       },
       {
         "month": "2026-12",
-        "count": 1
+        "count": 2
       }
     ],
     "weekSeries": [],
@@ -19236,7 +19271,7 @@
       },
       {
         "rating": 4,
-        "count": 186
+        "count": 187
       },
       {
         "rating": 4.5,
@@ -19299,7 +19334,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 286,
+        "count": 287,
         "averageRating": 3.5
       }
     ],
@@ -19432,18 +19467,18 @@
         "slug": "le-beau-mec"
       },
       {
-        "n": 545,
+        "n": 546,
         "kind": "latest",
-        "date": "2026-12-08",
-        "title": "No Rest for the Wicked",
-        "year": "2026",
-        "rating": 3.5,
-        "url": "https://letterboxd.com/laminthurein/film/no-rest-for-the-wicked-2026/",
+        "date": "2026-12-12",
+        "title": "Racewalkers",
+        "year": "2025",
+        "rating": 4,
+        "url": "https://letterboxd.com/laminthurein/film/racewalkers/",
         "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/laminthurein/film/no-rest-for-the-wicked-2026/",
-        "filmUid": "film:1363067",
-        "lid": "VbXw",
-        "slug": "no-rest-for-the-wicked-2026"
+        "reviewUrl": "https://letterboxd.com/laminthurein/film/racewalkers/",
+        "filmUid": "film:1055626",
+        "lid": "Iiag",
+        "slug": "racewalkers"
       }
     ]
   }
