@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-12T13:59:12.932Z",
+  "generatedAt": "2026-12-13T12:07:22.184Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,12 +18,12 @@
     "maxCount": 7
   },
   "stats": {
-    "films": 234,
-    "daysActive": 161,
+    "films": 236,
+    "daysActive": 162,
     "streak": 5,
     "streakFilms": 14,
     "rewatches": 6,
-    "liked": 15
+    "liked": 16
   },
   "monthLabels": [
     {
@@ -11185,10 +11185,37 @@
       "date": "2026-12-13",
       "week": 102,
       "weekday": 0,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 2,
+      "ratingAvg": 3,
+      "films": [
+        {
+          "title": "One Night Only",
+          "year": "2026",
+          "rating": 1.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/laminthurein/film/one-night-only-2026/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/laminthurein/film/one-night-only-2026/",
+          "filmUid": "film:1311677",
+          "lid": "T2gO",
+          "slug": "one-night-only-2026"
+        },
+        {
+          "title": "La Bola Negra",
+          "year": "2026",
+          "rating": 4.5,
+          "rewatch": false,
+          "liked": true,
+          "url": "https://letterboxd.com/laminthurein/film/la-bola-negra/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/laminthurein/film/la-bola-negra/",
+          "filmUid": "film:1302030",
+          "lid": "SDaQ",
+          "slug": "la-bola-negra"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/laminthurein/diary/films/for/2026/12/13/"
     },
@@ -15721,9 +15748,71 @@
         }
       ],
       "url": "https://letterboxd.com/laminthurein/diary/films/for/2026/12/12/"
+    },
+    {
+      "date": "2026-12-13",
+      "count": 2,
+      "ratingAvg": 3,
+      "films": [
+        {
+          "title": "One Night Only",
+          "year": "2026",
+          "rating": 1.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/laminthurein/film/one-night-only-2026/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/laminthurein/film/one-night-only-2026/",
+          "filmUid": "film:1311677",
+          "lid": "T2gO",
+          "slug": "one-night-only-2026"
+        },
+        {
+          "title": "La Bola Negra",
+          "year": "2026",
+          "rating": 4.5,
+          "rewatch": false,
+          "liked": true,
+          "url": "https://letterboxd.com/laminthurein/film/la-bola-negra/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/laminthurein/film/la-bola-negra/",
+          "filmUid": "film:1302030",
+          "lid": "SDaQ",
+          "slug": "la-bola-negra"
+        }
+      ],
+      "url": "https://letterboxd.com/laminthurein/diary/films/for/2026/12/13/"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-13",
+      "title": "One Night Only",
+      "year": "2026",
+      "rating": 1.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/laminthurein/film/one-night-only-2026/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/laminthurein/film/one-night-only-2026/",
+      "filmUid": "film:1311677",
+      "lid": "T2gO",
+      "slug": "one-night-only-2026"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "La Bola Negra",
+      "year": "2026",
+      "rating": 4.5,
+      "rewatch": false,
+      "liked": true,
+      "url": "https://letterboxd.com/laminthurein/film/la-bola-negra/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/laminthurein/film/la-bola-negra/",
+      "filmUid": "film:1302030",
+      "lid": "SDaQ",
+      "slug": "la-bola-negra"
+    },
     {
       "date": "2026-12-12",
       "title": "Racewalkers",
@@ -15919,34 +16008,6 @@
       "filmUid": "film:50958",
       "lid": "28z2",
       "slug": "resident-evil"
-    },
-    {
-      "date": "2026-09-30",
-      "title": "Coyote vs. Acme",
-      "year": "2026",
-      "rating": 4,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/laminthurein/film/coyote-vs-acme/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/laminthurein/film/coyote-vs-acme/",
-      "filmUid": "film:1089088",
-      "lid": "JHdm",
-      "slug": "coyote-vs-acme"
-    },
-    {
-      "date": "2026-09-12",
-      "title": "On the Sea",
-      "year": "2025",
-      "rating": 3.5,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/laminthurein/film/on-the-sea-2025/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/laminthurein/film/on-the-sea-2025/",
-      "filmUid": "film:1383867",
-      "lid": "W44m",
-      "slug": "on-the-sea-2025"
     }
   ],
   "byYear": {
@@ -18327,33 +18388,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 83,
-      "distinctFilms": 82,
+      "entries": 85,
+      "distinctFilms": 84,
       "firstEntry": "2026-01-01",
-      "lastEntry": "2026-12-12",
-      "spanDays": 346,
-      "daysActive": 64,
-      "multiFilmDays": 17,
+      "lastEntry": "2026-12-13",
+      "spanDays": 347,
+      "daysActive": 65,
+      "multiFilmDays": 18,
       "rewatches": 1,
-      "liked": 7,
-      "rated": 83,
+      "liked": 8,
+      "rated": 85,
       "releaseBreakdown": {
-        "sameYear": 32,
+        "sameYear": 34,
         "older": 51,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 82,
+        "firstWatches": 84,
         "rewatches": 1
       },
       "reviewBreakdown": {
-        "reviewed": 81,
+        "reviewed": 83,
         "notReviewed": 2
       },
       "averageRating": 3.4,
       "perDay": 0.24,
       "perWeek": 1.7,
-      "perMonth": 7.3,
+      "perMonth": 7.5,
       "streak": {
         "length": 4,
         "startDate": "2026-01-16",
@@ -18372,12 +18433,12 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 83,
-          "days": 64
+          "films": 85,
+          "days": 65
         }
       ],
       "perWeekday": [
-        12,
+        14,
         15,
         12,
         15,
@@ -18397,7 +18458,7 @@
         2,
         4,
         8,
-        2
+        4
       ],
       "monthSeries": [
         {
@@ -18446,7 +18507,7 @@
         },
         {
           "month": "2026-12",
-          "count": 2
+          "count": 4
         }
       ],
       "weekSeries": [
@@ -18748,7 +18809,7 @@
           "week": 50,
           "start": "2026-12-07",
           "end": "2026-12-13",
-          "count": 2
+          "count": 4
         },
         {
           "week": 51,
@@ -18776,7 +18837,7 @@
         },
         {
           "rating": 1.5,
-          "count": 2
+          "count": 3
         },
         {
           "rating": 2,
@@ -18800,7 +18861,7 @@
         },
         {
           "rating": 4.5,
-          "count": 5
+          "count": 6
         },
         {
           "rating": 5,
@@ -18847,7 +18908,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 60,
+          "count": 62,
           "averageRating": 3.5
         }
       ],
@@ -18922,52 +18983,52 @@
           "slug": "resident-evil-2026"
         },
         {
-          "n": 83,
+          "n": 85,
           "kind": "latest",
-          "date": "2026-12-12",
-          "title": "Racewalkers",
-          "year": "2025",
-          "rating": 4,
-          "url": "https://letterboxd.com/laminthurein/film/racewalkers/",
+          "date": "2026-12-13",
+          "title": "La Bola Negra",
+          "year": "2026",
+          "rating": 4.5,
+          "url": "https://letterboxd.com/laminthurein/film/la-bola-negra/",
           "reviewed": true,
-          "reviewUrl": "https://letterboxd.com/laminthurein/film/racewalkers/",
-          "filmUid": "film:1055626",
-          "lid": "Iiag",
-          "slug": "racewalkers"
+          "reviewUrl": "https://letterboxd.com/laminthurein/film/la-bola-negra/",
+          "filmUid": "film:1302030",
+          "lid": "SDaQ",
+          "slug": "la-bola-negra"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 2299,
-    "entries": 546,
-    "distinctFilms": 542,
+    "films": 2301,
+    "entries": 548,
+    "distinctFilms": 544,
     "firstEntry": "2022-10-01",
-    "lastEntry": "2026-12-12",
-    "spanDays": 1534,
-    "daysActive": 334,
-    "multiFilmDays": 115,
+    "lastEntry": "2026-12-13",
+    "spanDays": 1535,
+    "daysActive": 335,
+    "multiFilmDays": 116,
     "rewatches": 24,
-    "liked": 113,
-    "rated": 546,
+    "liked": 114,
+    "rated": 548,
     "releaseBreakdown": {
-      "sameYear": 151,
+      "sameYear": 153,
       "older": 395,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 522,
+      "firstWatches": 524,
       "rewatches": 24
     },
     "reviewBreakdown": {
-      "reviewed": 530,
+      "reviewed": 532,
       "notReviewed": 16
     },
     "averageRating": 3.5,
     "perDay": 0.36,
     "perWeek": 2.5,
-    "perMonth": 10.8,
+    "perMonth": 10.9,
     "streak": {
       "length": 7,
       "startDate": "2022-10-08",
@@ -19006,12 +19067,12 @@
       },
       {
         "year": 2026,
-        "films": 83,
-        "days": 64
+        "films": 85,
+        "days": 65
       }
     ],
     "perWeekday": [
-      69,
+      71,
       98,
       77,
       74,
@@ -19031,7 +19092,7 @@
       25,
       63,
       64,
-      64
+      66
     ],
     "monthSeries": [
       {
@@ -19236,7 +19297,7 @@
       },
       {
         "month": "2026-12",
-        "count": 2
+        "count": 4
       }
     ],
     "weekSeries": [],
@@ -19251,7 +19312,7 @@
       },
       {
         "rating": 1.5,
-        "count": 16
+        "count": 17
       },
       {
         "rating": 2,
@@ -19275,7 +19336,7 @@
       },
       {
         "rating": 4.5,
-        "count": 39
+        "count": 40
       },
       {
         "rating": 5,
@@ -19334,7 +19395,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 287,
+        "count": 289,
         "averageRating": 3.5
       }
     ],
@@ -19467,18 +19528,18 @@
         "slug": "le-beau-mec"
       },
       {
-        "n": 546,
+        "n": 548,
         "kind": "latest",
-        "date": "2026-12-12",
-        "title": "Racewalkers",
-        "year": "2025",
-        "rating": 4,
-        "url": "https://letterboxd.com/laminthurein/film/racewalkers/",
+        "date": "2026-12-13",
+        "title": "La Bola Negra",
+        "year": "2026",
+        "rating": 4.5,
+        "url": "https://letterboxd.com/laminthurein/film/la-bola-negra/",
         "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/laminthurein/film/racewalkers/",
-        "filmUid": "film:1055626",
-        "lid": "Iiag",
-        "slug": "racewalkers"
+        "reviewUrl": "https://letterboxd.com/laminthurein/film/la-bola-negra/",
+        "filmUid": "film:1302030",
+        "lid": "SDaQ",
+        "slug": "la-bola-negra"
       }
     ]
   }
