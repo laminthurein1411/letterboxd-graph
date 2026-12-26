@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-25T04:59:31.019Z",
+  "generatedAt": "2026-12-26T04:57:54.737Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 7
   },
   "stats": {
-    "films": 236,
-    "daysActive": 162,
+    "films": 238,
+    "daysActive": 163,
     "streak": 5,
     "streakFilms": 14,
     "rewatches": 6,
@@ -11344,10 +11344,37 @@
       "date": "2026-12-25",
       "week": 103,
       "weekday": 5,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 2,
+      "ratingAvg": 3.8,
+      "films": [
+        {
+          "title": "Ray Gunn",
+          "year": "2026",
+          "rating": 3.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/laminthurein/film/ray-gunn/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/laminthurein/film/ray-gunn/",
+          "filmUid": "film:844916",
+          "lid": "zs0M",
+          "slug": "ray-gunn"
+        },
+        {
+          "title": "La Gradiva",
+          "year": "2026",
+          "rating": 4,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/laminthurein/film/la-gradiva/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/laminthurein/film/la-gradiva/",
+          "filmUid": "film:1041139",
+          "lid": "HGtE",
+          "slug": "la-gradiva"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/laminthurein/diary/films/for/2026/12/25/"
     },
@@ -15782,9 +15809,71 @@
         }
       ],
       "url": "https://letterboxd.com/laminthurein/diary/films/for/2026/12/13/"
+    },
+    {
+      "date": "2026-12-25",
+      "count": 2,
+      "ratingAvg": 3.8,
+      "films": [
+        {
+          "title": "Ray Gunn",
+          "year": "2026",
+          "rating": 3.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/laminthurein/film/ray-gunn/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/laminthurein/film/ray-gunn/",
+          "filmUid": "film:844916",
+          "lid": "zs0M",
+          "slug": "ray-gunn"
+        },
+        {
+          "title": "La Gradiva",
+          "year": "2026",
+          "rating": 4,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/laminthurein/film/la-gradiva/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/laminthurein/film/la-gradiva/",
+          "filmUid": "film:1041139",
+          "lid": "HGtE",
+          "slug": "la-gradiva"
+        }
+      ],
+      "url": "https://letterboxd.com/laminthurein/diary/films/for/2026/12/25/"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-25",
+      "title": "Ray Gunn",
+      "year": "2026",
+      "rating": 3.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/laminthurein/film/ray-gunn/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/laminthurein/film/ray-gunn/",
+      "filmUid": "film:844916",
+      "lid": "zs0M",
+      "slug": "ray-gunn"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "La Gradiva",
+      "year": "2026",
+      "rating": 4,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/laminthurein/film/la-gradiva/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/laminthurein/film/la-gradiva/",
+      "filmUid": "film:1041139",
+      "lid": "HGtE",
+      "slug": "la-gradiva"
+    },
     {
       "date": "2026-12-13",
       "title": "One Night Only",
@@ -15980,34 +16069,6 @@
       "filmUid": "film:50995",
       "lid": "28F0",
       "slug": "collateral"
-    },
-    {
-      "date": "2026-10-04",
-      "title": "From Dusk Till Dawn",
-      "year": "1996",
-      "rating": 4,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/laminthurein/film/from-dusk-till-dawn/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/laminthurein/film/from-dusk-till-dawn/",
-      "filmUid": "film:51397",
-      "lid": "29HQ",
-      "slug": "from-dusk-till-dawn"
-    },
-    {
-      "date": "2026-10-02",
-      "title": "Resident Evil",
-      "year": "2002",
-      "rating": 3.5,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/laminthurein/film/resident-evil/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/laminthurein/film/resident-evil/",
-      "filmUid": "film:50958",
-      "lid": "28z2",
-      "slug": "resident-evil"
     }
   ],
   "byYear": {
@@ -18388,33 +18449,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 85,
-      "distinctFilms": 84,
+      "entries": 87,
+      "distinctFilms": 86,
       "firstEntry": "2026-01-01",
-      "lastEntry": "2026-12-13",
-      "spanDays": 347,
-      "daysActive": 65,
-      "multiFilmDays": 18,
+      "lastEntry": "2026-12-25",
+      "spanDays": 359,
+      "daysActive": 66,
+      "multiFilmDays": 19,
       "rewatches": 1,
       "liked": 8,
-      "rated": 85,
+      "rated": 87,
       "releaseBreakdown": {
-        "sameYear": 34,
+        "sameYear": 36,
         "older": 51,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 84,
+        "firstWatches": 86,
         "rewatches": 1
       },
       "reviewBreakdown": {
-        "reviewed": 83,
+        "reviewed": 85,
         "notReviewed": 2
       },
       "averageRating": 3.4,
       "perDay": 0.24,
       "perWeek": 1.7,
-      "perMonth": 7.5,
+      "perMonth": 7.4,
       "streak": {
         "length": 4,
         "startDate": "2026-01-16",
@@ -18433,8 +18494,8 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 85,
-          "days": 65
+          "films": 87,
+          "days": 66
         }
       ],
       "perWeekday": [
@@ -18443,7 +18504,7 @@
         12,
         15,
         10,
-        13,
+        15,
         6
       ],
       "perMonthOfYear": [
@@ -18458,7 +18519,7 @@
         2,
         4,
         8,
-        4
+        6
       ],
       "monthSeries": [
         {
@@ -18507,7 +18568,7 @@
         },
         {
           "month": "2026-12",
-          "count": 4
+          "count": 6
         }
       ],
       "weekSeries": [
@@ -18821,7 +18882,7 @@
           "week": 52,
           "start": "2026-12-21",
           "end": "2026-12-27",
-          "count": 0
+          "count": 2
         },
         {
           "week": 53,
@@ -18853,11 +18914,11 @@
         },
         {
           "rating": 3.5,
-          "count": 28
+          "count": 29
         },
         {
           "rating": 4,
-          "count": 23
+          "count": 24
         },
         {
           "rating": 4.5,
@@ -18908,7 +18969,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 62,
+          "count": 64,
           "averageRating": 3.5
         }
       ],
@@ -18983,52 +19044,52 @@
           "slug": "resident-evil-2026"
         },
         {
-          "n": 85,
+          "n": 87,
           "kind": "latest",
-          "date": "2026-12-13",
-          "title": "La Bola Negra",
+          "date": "2026-12-25",
+          "title": "La Gradiva",
           "year": "2026",
-          "rating": 4.5,
-          "url": "https://letterboxd.com/laminthurein/film/la-bola-negra/",
+          "rating": 4,
+          "url": "https://letterboxd.com/laminthurein/film/la-gradiva/",
           "reviewed": true,
-          "reviewUrl": "https://letterboxd.com/laminthurein/film/la-bola-negra/",
-          "filmUid": "film:1302030",
-          "lid": "SDaQ",
-          "slug": "la-bola-negra"
+          "reviewUrl": "https://letterboxd.com/laminthurein/film/la-gradiva/",
+          "filmUid": "film:1041139",
+          "lid": "HGtE",
+          "slug": "la-gradiva"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 2304,
-    "entries": 548,
-    "distinctFilms": 544,
+    "films": 2306,
+    "entries": 550,
+    "distinctFilms": 546,
     "firstEntry": "2022-10-01",
-    "lastEntry": "2026-12-13",
-    "spanDays": 1535,
-    "daysActive": 335,
-    "multiFilmDays": 116,
+    "lastEntry": "2026-12-25",
+    "spanDays": 1547,
+    "daysActive": 336,
+    "multiFilmDays": 117,
     "rewatches": 24,
     "liked": 114,
-    "rated": 548,
+    "rated": 550,
     "releaseBreakdown": {
-      "sameYear": 153,
+      "sameYear": 155,
       "older": 395,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 524,
+      "firstWatches": 526,
       "rewatches": 24
     },
     "reviewBreakdown": {
-      "reviewed": 532,
+      "reviewed": 534,
       "notReviewed": 16
     },
     "averageRating": 3.5,
     "perDay": 0.36,
     "perWeek": 2.5,
-    "perMonth": 10.9,
+    "perMonth": 10.8,
     "streak": {
       "length": 7,
       "startDate": "2022-10-08",
@@ -19067,8 +19128,8 @@
       },
       {
         "year": 2026,
-        "films": 85,
-        "days": 65
+        "films": 87,
+        "days": 66
       }
     ],
     "perWeekday": [
@@ -19077,7 +19138,7 @@
       77,
       74,
       70,
-      77,
+      79,
       81
     ],
     "perMonthOfYear": [
@@ -19092,7 +19153,7 @@
       25,
       63,
       64,
-      66
+      68
     ],
     "monthSeries": [
       {
@@ -19297,7 +19358,7 @@
       },
       {
         "month": "2026-12",
-        "count": 4
+        "count": 6
       }
     ],
     "weekSeries": [],
@@ -19328,11 +19389,11 @@
       },
       {
         "rating": 3.5,
-        "count": 138
+        "count": 139
       },
       {
         "rating": 4,
-        "count": 187
+        "count": 188
       },
       {
         "rating": 4.5,
@@ -19395,7 +19456,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 289,
+        "count": 291,
         "averageRating": 3.5
       }
     ],
@@ -19528,18 +19589,18 @@
         "slug": "le-beau-mec"
       },
       {
-        "n": 548,
+        "n": 550,
         "kind": "latest",
-        "date": "2026-12-13",
-        "title": "La Bola Negra",
+        "date": "2026-12-25",
+        "title": "La Gradiva",
         "year": "2026",
-        "rating": 4.5,
-        "url": "https://letterboxd.com/laminthurein/film/la-bola-negra/",
+        "rating": 4,
+        "url": "https://letterboxd.com/laminthurein/film/la-gradiva/",
         "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/laminthurein/film/la-bola-negra/",
-        "filmUid": "film:1302030",
-        "lid": "SDaQ",
-        "slug": "la-bola-negra"
+        "reviewUrl": "https://letterboxd.com/laminthurein/film/la-gradiva/",
+        "filmUid": "film:1041139",
+        "lid": "HGtE",
+        "slug": "la-gradiva"
       }
     ]
   }
