@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-30T05:24:26.916Z",
+  "generatedAt": "2026-12-31T05:26:46.128Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 7
   },
   "stats": {
-    "films": 238,
-    "daysActive": 163,
+    "films": 239,
+    "daysActive": 164,
     "streak": 5,
     "streakFilms": 14,
     "rewatches": 6,
@@ -11426,10 +11426,24 @@
       "date": "2026-12-30",
       "week": 104,
       "weekday": 3,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 1.5,
+      "films": [
+        {
+          "title": "Marsupilami",
+          "year": "2025",
+          "rating": 1.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/laminthurein/film/marsupilami-2025/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/laminthurein/film/marsupilami-2025/",
+          "filmUid": "film:1032860",
+          "lid": "HkWk",
+          "slug": "marsupilami-2025"
+        }
+      ],
+      "level": 1,
       "inRange": true,
       "url": "https://letterboxd.com/laminthurein/diary/films/for/2026/12/30/"
     },
@@ -15843,9 +15857,44 @@
         }
       ],
       "url": "https://letterboxd.com/laminthurein/diary/films/for/2026/12/25/"
+    },
+    {
+      "date": "2026-12-30",
+      "count": 1,
+      "ratingAvg": 1.5,
+      "films": [
+        {
+          "title": "Marsupilami",
+          "year": "2025",
+          "rating": 1.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/laminthurein/film/marsupilami-2025/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/laminthurein/film/marsupilami-2025/",
+          "filmUid": "film:1032860",
+          "lid": "HkWk",
+          "slug": "marsupilami-2025"
+        }
+      ],
+      "url": "https://letterboxd.com/laminthurein/diary/films/for/2026/12/30/"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-30",
+      "title": "Marsupilami",
+      "year": "2025",
+      "rating": 1.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/laminthurein/film/marsupilami-2025/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/laminthurein/film/marsupilami-2025/",
+      "filmUid": "film:1032860",
+      "lid": "HkWk",
+      "slug": "marsupilami-2025"
+    },
     {
       "date": "2026-12-25",
       "title": "Ray Gunn",
@@ -16055,20 +16104,6 @@
       "filmUid": "film:1174157",
       "lid": "Ngwa",
       "slug": "insidious-out-of-the-further"
-    },
-    {
-      "date": "2026-10-04",
-      "title": "Collateral",
-      "year": "2004",
-      "rating": 4.5,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/laminthurein/film/collateral/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/laminthurein/film/collateral/",
-      "filmUid": "film:50995",
-      "lid": "28F0",
-      "slug": "collateral"
     }
   ],
   "byYear": {
@@ -18449,27 +18484,27 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 87,
-      "distinctFilms": 86,
+      "entries": 88,
+      "distinctFilms": 87,
       "firstEntry": "2026-01-01",
-      "lastEntry": "2026-12-25",
-      "spanDays": 359,
-      "daysActive": 66,
+      "lastEntry": "2026-12-30",
+      "spanDays": 364,
+      "daysActive": 67,
       "multiFilmDays": 19,
       "rewatches": 1,
       "liked": 8,
-      "rated": 87,
+      "rated": 88,
       "releaseBreakdown": {
         "sameYear": 36,
-        "older": 51,
+        "older": 52,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 86,
+        "firstWatches": 87,
         "rewatches": 1
       },
       "reviewBreakdown": {
-        "reviewed": 85,
+        "reviewed": 86,
         "notReviewed": 2
       },
       "averageRating": 3.4,
@@ -18494,15 +18529,15 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 87,
-          "days": 66
+          "films": 88,
+          "days": 67
         }
       ],
       "perWeekday": [
         14,
         15,
         12,
-        15,
+        16,
         10,
         15,
         6
@@ -18519,7 +18554,7 @@
         2,
         4,
         8,
-        6
+        7
       ],
       "monthSeries": [
         {
@@ -18568,7 +18603,7 @@
         },
         {
           "month": "2026-12",
-          "count": 6
+          "count": 7
         }
       ],
       "weekSeries": [
@@ -18888,7 +18923,7 @@
           "week": 53,
           "start": "2026-12-28",
           "end": "2027-01-03",
-          "count": 0
+          "count": 1
         }
       ],
       "ratings": [
@@ -18898,7 +18933,7 @@
         },
         {
           "rating": 1.5,
-          "count": 3
+          "count": 4
         },
         {
           "rating": 2,
@@ -18969,7 +19004,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 64,
+          "count": 65,
           "averageRating": 3.5
         }
       ],
@@ -19044,46 +19079,46 @@
           "slug": "resident-evil-2026"
         },
         {
-          "n": 87,
+          "n": 88,
           "kind": "latest",
-          "date": "2026-12-25",
-          "title": "La Gradiva",
-          "year": "2026",
-          "rating": 4,
-          "url": "https://letterboxd.com/laminthurein/film/la-gradiva/",
+          "date": "2026-12-30",
+          "title": "Marsupilami",
+          "year": "2025",
+          "rating": 1.5,
+          "url": "https://letterboxd.com/laminthurein/film/marsupilami-2025/",
           "reviewed": true,
-          "reviewUrl": "https://letterboxd.com/laminthurein/film/la-gradiva/",
-          "filmUid": "film:1041139",
-          "lid": "HGtE",
-          "slug": "la-gradiva"
+          "reviewUrl": "https://letterboxd.com/laminthurein/film/marsupilami-2025/",
+          "filmUid": "film:1032860",
+          "lid": "HkWk",
+          "slug": "marsupilami-2025"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 2306,
-    "entries": 550,
-    "distinctFilms": 546,
+    "films": 2308,
+    "entries": 551,
+    "distinctFilms": 547,
     "firstEntry": "2022-10-01",
-    "lastEntry": "2026-12-25",
-    "spanDays": 1547,
-    "daysActive": 336,
+    "lastEntry": "2026-12-30",
+    "spanDays": 1552,
+    "daysActive": 337,
     "multiFilmDays": 117,
     "rewatches": 24,
     "liked": 114,
-    "rated": 550,
+    "rated": 551,
     "releaseBreakdown": {
       "sameYear": 155,
-      "older": 395,
+      "older": 396,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 526,
+      "firstWatches": 527,
       "rewatches": 24
     },
     "reviewBreakdown": {
-      "reviewed": 534,
+      "reviewed": 535,
       "notReviewed": 16
     },
     "averageRating": 3.5,
@@ -19128,15 +19163,15 @@
       },
       {
         "year": 2026,
-        "films": 87,
-        "days": 66
+        "films": 88,
+        "days": 67
       }
     ],
     "perWeekday": [
       71,
       98,
       77,
-      74,
+      75,
       70,
       79,
       81
@@ -19153,7 +19188,7 @@
       25,
       63,
       64,
-      68
+      69
     ],
     "monthSeries": [
       {
@@ -19358,7 +19393,7 @@
       },
       {
         "month": "2026-12",
-        "count": 6
+        "count": 7
       }
     ],
     "weekSeries": [],
@@ -19373,7 +19408,7 @@
       },
       {
         "rating": 1.5,
-        "count": 17
+        "count": 18
       },
       {
         "rating": 2,
@@ -19456,7 +19491,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 291,
+        "count": 292,
         "averageRating": 3.5
       }
     ],
@@ -19589,18 +19624,18 @@
         "slug": "le-beau-mec"
       },
       {
-        "n": 550,
+        "n": 551,
         "kind": "latest",
-        "date": "2026-12-25",
-        "title": "La Gradiva",
-        "year": "2026",
-        "rating": 4,
-        "url": "https://letterboxd.com/laminthurein/film/la-gradiva/",
+        "date": "2026-12-30",
+        "title": "Marsupilami",
+        "year": "2025",
+        "rating": 1.5,
+        "url": "https://letterboxd.com/laminthurein/film/marsupilami-2025/",
         "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/laminthurein/film/la-gradiva/",
-        "filmUid": "film:1041139",
-        "lid": "HGtE",
-        "slug": "la-gradiva"
+        "reviewUrl": "https://letterboxd.com/laminthurein/film/marsupilami-2025/",
+        "filmUid": "film:1032860",
+        "lid": "HkWk",
+        "slug": "marsupilami-2025"
       }
     ]
   }
